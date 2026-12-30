@@ -1,0 +1,12 @@
+
+name: AIRAL Automation Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: AIRAL system test
+        run: echo "AIRAL cloud automation is working!"
